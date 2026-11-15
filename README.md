@@ -16,14 +16,14 @@ The content is served as is. When using the content in a business environment th
 
 | Category | Count |
 | --- | --- |
-| DNS | 17 |
-| IP | 78 |
+| DNS | 18 |
+| IP | 81 |
 | MD5 | 12 |
 | SHA1 | 5 |
-| SHA256 | 8 |
+| SHA256 | 9 |
 | SSL | 1 |
-| URL | 23 |
-| CVEID | 4 |
+| URL | 25 |
+| CVEID | 5 |
 | RANSOMWARELEAK | 1 |
 | JA3 | 1 |
 | NamePipe | 1 |
@@ -272,6 +272,17 @@ Terms of Service: https://ellio.tech/beta-terms-and-conditions
 - https://siberkapan.org/domains/siberkapan/txt
 - https://siberkapan.org/api/v1/list/txt
 
+# HoneyLabs
+- https://honeylabs.net/feed/exploiters
+- https://honeylabs.net/feed/malware-infrastructure
+- https://honeylabs.net/feed/malware-samples
+
+Terms of use: https://honeylabs.net/feed/about
+# OffSeq Mirage
+- https://feeds.offseq.com/mirage-feed/latest/ipv4-7d.txt
+- https://feeds.offseq.com/mirage-feed/latest/urls-7d.txt
+- https://feeds.offseq.com/mirage-feed/latest/cves-7d.csv
+
 # VPN
 - https://github.com/X4BNet/lists_vpn/tree/main
 - https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/NordVPN/nordvpn_ips_list.csv
@@ -287,6 +298,10 @@ Terms of Service: https://ellio.tech/beta-terms-and-conditions
 # NamePipes
 - https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv
   
+# NetAPI
+- https://netapi.com/zf-api/f/compromised/domains/live/
+- https://netapi.com/zf-api/f/compromised/ip/live/
+
 # Notable links
 - https://github.com/eset/malware-ioc
 - https://www.misp-project.org/feeds/
