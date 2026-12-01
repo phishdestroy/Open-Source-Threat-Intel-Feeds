@@ -29,8 +29,8 @@ Binarydefense;Binary Defense Systems Artillery Threat Intelligence Feed and Banl
 Github;Fox-IT Cobalt Strike Servers;IP;https://raw.githubusercontent.com/fox-it/cobaltstrike-extraneous-space/master/cobaltstrike-servers.csv;Active
 CISA;KNOWN EXPLOITED VULNERABILITIES CATALOG (CSV);CVEID;https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv;Active
 MISP Feed CERT-FR;MISP Feed CERT-FR;MD5;https://misp.cert.ssi.gouv.fr/feed-misp/hashes.csv;Active
-Carbon Black;Cobalt Strike Lucky Mouse;IP;https://github.com/carbonblack/active_c2_ioc_public/blob/main/cobaltstrike/actor-specific/cobaltstrike_luckymouse_ta428.csv;Active
-Carbon Black;Cobalt Strike Pyxie;IP;https://github.com/carbonblack/active_c2_ioc_public/blob/main/cobaltstrike/actor-specific/cobaltstrike_pyxie.csv;Active
+Carbon Black;Cobalt Strike Lucky Mouse;IP;https://github.com/carbonblack/active_c2_ioc_public/blob/main/cobaltstrike/actor-specific/cobaltstrike_luckymouse_ta428.csv;Offline
+Carbon Black;Cobalt Strike Pyxie;IP;https://github.com/carbonblack/active_c2_ioc_public/blob/main/cobaltstrike/actor-specific/cobaltstrike_pyxie.csv;Offline
 Carbon Black;ShadowPad IOC;IP;https://github.com/carbonblack/active_c2_ioc_public/blob/main/shadowpad/shadowpad_202209.tsv;Offline
 mrlooquer;Mr. Looquer IOC Feed;IP;https://iocfeed.mrlooquer.com/feed.csv;Offline
 mrlooquer;Mr. Looquer IOC Feed;DNS;https://iocfeed.mrlooquer.com/feed.csv;Offline
@@ -43,10 +43,10 @@ Ipsum; Malicious and/or suspicious ip adrresses;IP;https://raw.githubusercontent
 Ipsum; Malicious and/or suspicious ip adrresses;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/7.txt;Active
 Ipsum; Malicious and/or suspicious ip adrresses;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/8.txt;Active
 eCrimeLabs;Vulnerabilities with Metasploit exploit available;CVEID;https://feeds.ecrimelabs.net/data/metasploit-cve;Active
-drb-ra;IPC2s-30day;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/IPC2s-30day.csv;Active
-drb-ra;domainC2swithURLwithIP-30day-filter-abused;URL;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2swithURLwithIP-30day-filter-abused.csv;Active
-drb-ra;domainC2swithURLwithIP-30day-filter-abused;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2swithURLwithIP-30day-filter-abused.csv;Active
-drb-ra;domainC2s;URL;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2s.csv;Active
+drb-ra;IPC2s-30day;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/IPC2s-30day.csv;Offline
+drb-ra;domainC2swithURLwithIP-30day-filter-abused;URL;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2swithURLwithIP-30day-filter-abused.csv;Offline
+drb-ra;domainC2swithURLwithIP-30day-filter-abused;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2swithURLwithIP-30day-filter-abused.csv;Offline
+drb-ra;domainC2s;URL;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/domainC2s.csv;Offline
 montysecurity;Ratel C2;IP;https://github.com/montysecurity/C2-Tracker/blob/main/data/Brute%20Ratel%20C4%20IPs.txt;Offline
 montysecurity;Cobalt Strike;IP;https://github.com/montysecurity/C2-Tracker/blob/main/data/Brute%20Ratel%20C4%20IPs.txt;Offline
 montysecurity;Sliver C2;IP;https://github.com/montysecurity/C2-Tracker/blob/main/data/Sliver%20C2%20IPs.txt;Offline
@@ -88,7 +88,7 @@ Botvrij.eu;OSINT MD5 Hashes;MD5;https://www.botvrij.eu/data/feed-osint/hashes.cs
 PhishTank;Phishing URLs;URL;http://data.phishtank.com/data/online-valid.json;Active
 Cert.PL;Recent Phishing Domains;URL;https://hole.cert.pl/domains/domains.csv;Active
 AlienVault;IP Reputation Generic;IP;https://reputation.alienvault.com/reputation.generic;Active
-GreenSnow;IP Blocklist;IP;https://blocklist.greensnow.co/greensnow.txt;Offline
+GreenSnow;IP Blocklist;IP;https://blocklist.greensnow.co/greensnow.txt;Active
 CINSscore;Bad IP list;IP;https://cinsscore.com/list/ci-badguys.txt;Active
 CyberCure;Blocked URL Feed;URL;https://api.cybercure.ai/feed/get_url?type=csv;Offline
 CyberCure;BLocked IP Feed;IP;https://api.cybercure.ai/feed/get_ips?type=csv;Offline
@@ -116,7 +116,7 @@ urlabuse;Phishing URL feed;URL;https://urlabuse.com/public/data/phishing_url.txt
 urlabuse;Hacked URL feed;URL;https://urlabuse.com/public/data/hacked_url.txt;Offline
 urlabuse;Malware Domain Feed APK;URL;https://urlabuse.com/public/data/malware_url.txt;Offline
 tsirolnik;Spam Domains;DNS;https://raw.githubusercontent.com/tsirolnik/spam-domains-list/master/spamdomains.txt;Active
-drb-ra;Unverified C2 IPs;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/unverified/IPC2s.csv;Active
+drb-ra;Unverified C2 IPs;IP;https://github.com/drb-ra/C2IntelFeeds/blob/master/feeds/unverified/IPC2s.csv;Offline
 DigitalSide Threat-Intel;DigitalSide Threat-Intel URLs last 7 days;URL;https://osint.digitalside.it/Threat-Intel/lists/latesturls.txt;Offline
 DigitalSide Threat-Intel;DigitalSide Threat-Intel IPs last 7 days;IP;https://osint.digitalside.it/Threat-Intel/lists/latesturls.txt;Offline
 DigitalSide Threat-Intel;DigitalSide Threat-Intel DNS last 7 days;DNS;https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt;Offline
@@ -136,10 +136,10 @@ threatview.io;SHA File Hash Blocklist SHA hashes of files known or linked with m
 ransomware.live;Returns all victims mentioned on ransomware leaked sites;RANSOMWARELEAK;https://api.ransomware.live/allcyberattacks;Active
 Abuse.ch;JA3 Fingerprints;JA3;https://sslbl.abuse.ch/blacklist/ja3_fingerprints.csv;Active
 cydave;List of observed SSH authentication attempts, last 24 hours;IP;https://blocklists.0dave.ch/ssh.txt;Offline
-X4BNet;VPN IPs;IP;https://github.com/X4BNet/lists_vpn/blob/main/output/vpn/ipv4.txt;Active
-mthcht;Suspicious Named Pipes;NamePipe;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv;Active
-mthcht;Nord VPN IP List;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/NordVPN/nordvpn_ips_list.csv;Active
-mthcht;Proton VPN IP List;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/ProtonVPN/protonvpn_ip_list.csv;Active
+X4BNet;VPN IPs;IP;https://github.com/X4BNet/lists_vpn/blob/main/output/vpn/ipv4.txt;Offline
+mthcht;Suspicious Named Pipes;NamePipe;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv;Offline
+mthcht;Nord VPN IP List;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/NordVPN/nordvpn_ips_list.csv;Offline
+mthcht;Proton VPN IP List;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/ProtonVPN/protonvpn_ip_list.csv;Offline
 Daniel Austin MBCS;TOR Exit Nodes;IP;https://www.dan.me.uk/torlist/?exit;Active
 Daniel Austin MBCS;TOR All Nodes;IP;https://www.dan.me.uk/torlist/?full;Active
 Spamhaus Project;Don't Route Or Peer Lists (DROP);IP;https://www.spamhaus.org/drop/drop_v4.json;Active
@@ -158,3 +158,14 @@ HoneyLabs;SHA256 hashes of payloads fetched from those loaders that VirusTotal c
 OffSeq;Attacker IPv4 addresses seen by the OffSeq Mirage honeypot fleet in the last 7 days. Listed only after a completed handshake with a sensor, research scanners excluded. CC BY 4.0, updated daily.;IP;https://feeds.offseq.com/mirage-feed/latest/ipv4-7d.txt;Active
 OffSeq;Malware payload download URLs captured by the OffSeq Mirage honeypot fleet in the last 7 days. CC BY 4.0, updated daily.;URL;https://feeds.offseq.com/mirage-feed/latest/urls-7d.txt;Active
 OffSeq;CVEs exploited against the OffSeq Mirage honeypot fleet in the last 7 days, with CISA KEV flag and attempt counts. CC BY 4.0, updated daily.;CVEID;https://feeds.offseq.com/mirage-feed/latest/cves-7d.csv;Active
+smet.cz;Newly registered domains first seen today (UTC), updated several times a day across 1,600+ TLDs. CC BY 4.0.;DNS;https://smet.cz/nrd/data/today.txt;Active
+smet.cz;Newly registered domains first seen in the last 7 days, updated several times a day across 1,600+ TLDs. CC BY 4.0.;DNS;https://smet.cz/nrd/data/7d.txt;Active
+smet.cz;Newly registered domains first seen in the last 30 days, updated several times a day across 1,600+ TLDs. CC BY 4.0.;DNS;https://smet.cz/nrd/data/30d.txt;Active
+CTI Forecast;Top 500 IPv4 addresses by confidence (score >= 80) seen in the last 30 days, extracted from 370+ security research publications and our own EU honeypot sensors, research scanners excluded. 24 h delay, updated hourly.;IP;https://ctiforecast.com/feeds/public/ip.txt;Active
+CTI Forecast;Malicious domains (score >= 80) seen in the last 30 days, extracted from 370+ security research publications with legitimate and popular domains filtered out. 24 h delay, updated hourly.;DNS;https://ctiforecast.com/feeds/public/domain.txt;Active
+CTI Forecast;Top 500 malicious file SHA-256 hashes (score >= 80) seen in the last 30 days, extracted from 370+ security research publications. 24 h delay, updated hourly.;SHA256;https://ctiforecast.com/feeds/public/sha256.txt;Active
+Agentic Attack Detections;IPv4 addresses tied to AI agent attack frameworks (ARTEX, Cairn, PentAGI, CyberStrikeAI, Strix and Hermes Agent) in public reporting. Each address has a source report and a review date in iocs/indicators.csv.;IP;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/ipv4.txt;Active
+Agentic Attack Detections;Domains tied to AI agent attack frameworks (ARTEX, Cairn, CyberStrikeAI and others) in public reporting.;DNS;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/domains.txt;Active
+Agentic Attack Detections;URLs tied to AI agent attack frameworks (ARTEX, Cairn, PentAGI and others) in public reporting.;URL;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/urls.txt;Active
+Agentic Attack Detections;SHA-256 hashes of files tied to AI agent attack frameworks (ARTEX, PentAGI, Hermes Agent and others) in public reporting.;SHA256;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sha256.txt;Active
+Agentic Attack Detections;MD5 hashes of files tied to the CyberStrikeAI attack framework in public reporting.;MD5;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/md5.txt;Active
