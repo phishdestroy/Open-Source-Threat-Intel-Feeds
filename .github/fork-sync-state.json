@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-01T15:55:08.235858+00:00",
+  "checked_at": "2026-12-02T11:56:05.407796+00:00",
   "upstream": "Bert-JanP/Open-Source-Threat-Intel-Feeds",
   "upstream_branch": "main",
-  "upstream_commit": "ca27be02aafa795c7a274c2f183b2ca02d95bce8",
+  "upstream_commit": "d5388d88ba0c3780ab72da34e9e398937717e1ab",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
