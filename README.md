@@ -42,15 +42,13 @@ Vendor;Description;Category;Url;FeedStatus
 
 ## Catalog at a glance
 
-The catalog currently contains **170 feed entries** across the following indicator categories:
-
 | Category | Count |
 | --- | --- |
-| DNS | 23 |
-| IP | 83 |
+| DNS | 22 |
+| IP | 84 |
+| SHA256 | 11 |
 | MD5 | 13 |
 | SHA1 | 5 |
-| SHA256 | 11 |
 | SSL | 1 |
 | URL | 26 |
 | CVEID | 5 |
@@ -141,6 +139,11 @@ Community contributions keep this catalog useful and current.
 - https://sslbl.abuse.ch/blacklist/ja3_fingerprints.csv
 
 Terms of Service: https://sslbl.abuse.ch/blacklist/, https://feodotracker.abuse.ch/blocklist/
+
+# acidripp.com
+- https://cybersecurity.acidripp.com/feed/malware/hashes.txt
+
+Terms of Service: https://cybersecurity.acidripp.com/en/threat-feed/
 
 # Blocklist.de
 - https://lists.blocklist.de/lists/all.txt
@@ -337,19 +340,19 @@ Terms of use: https://honeylabs.net/feed/about
 - https://feeds.offseq.com/mirage-feed/latest/urls-7d.txt
 - https://feeds.offseq.com/mirage-feed/latest/cves-7d.csv
 
-# CTI Forecast
-- https://ctiforecast.com/feeds/public/ip.txt
-- https://ctiforecast.com/feeds/public/domain.txt
-- https://ctiforecast.com/feeds/public/sha256.txt
-  
-Terms of use: https://ctiforecast.com/en/terms
-
 # Agentic Attack Detections
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/ipv4.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/domains.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/urls.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sha256.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/md5.txt
+
+# Public Mosaic
+- https://publicmosaic.com/
+- https://publicmosaic.com/feed/iocs.csv
+- https://publicmosaic.com/feed/c2-ips.txt
+
+Terms of use: https://publicmosaic.com/terms-of-service
 
 # VPN
 - https://github.com/X4BNet/lists_vpn/tree/main
